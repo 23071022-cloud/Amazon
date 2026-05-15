@@ -1,0 +1,695 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+html,body{
+     height: 100%;
+     width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+}
+#header{
+    height: 10%;
+    width: 100%;
+    border: 1px solid black;
+    background-color: black;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    z-index: 1;
+}
+.headertext{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:medium;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+#logo{
+    margin-right: 40px;
+    margin-left: 20px;
+}
+#logo:hover{
+    /* height:10%;
+    width: 180px; */
+    background-color: red;
+}
+.search-bar{
+    width:750px;
+    height: 30px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    padding: 10px 20px;
+    margin-left: 30px;
+}
+.search-bar input{
+    background: transparent;
+    flex:1;
+    border: 0;
+    outline: none;
+    padding: 2px;
+    font-size: 20px;
+    color: black;
+}
+.search-bar button i{
+    width: 25px;
+}
+.search-bar button{
+    border: 0;
+    border-radius: 10px;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    background-color: orange;
+}
+#fakeheader{
+    height: 10%;
+    width: 100%;
+    background-color: black;
+}
+#d1:hover{
+    padding: 20px;
+    border-style:dotted;
+}
+#d3:hover{
+    padding: 20px;
+    border-style:dotted;
+}
+#d4:hover{
+    padding: 20px;
+    border-style:dotted;
+}
+#d5:hover{
+    padding: 20px;
+    border-style:dotted;
+}
+#d6:hover{
+    padding: 20px;
+    border-style:dotted;
+}
+ul{
+    list-style-type: none;
+}ul li{
+    display:inline-block;
+}
+.dropdown{
+    display: none;;
+}
+ul li :hover .dropdown{
+    display: block;
+    position: absolute;
+    background-color: black;
+}
+.dropdown ul li{
+    display: block;
+}
+.headertext{
+    align-items: center;
+    text-align: center;
+    display: flex;
+    padding: 20px;
+    z-index: 1;
+}
+
+#shortheading{
+    height: 7%;
+    width: 100%;
+    background-color: rgb(35, 41, 82); 
+    font-family:Arial, Helvetica, sans-serif;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.short{
+    margin-right: 18px;
+    font-weight: lighter;
+    padding: 7px;
+
+
+}
+.short:hover{
+    border: 1px solid white;
+    padding: 7px;
+}
+#page1{
+    /* background-color: pink;
+    background-image:linear-gradient(pink,white); */
+    height: 80%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#page1 img{
+    height: 100%;
+    width: 100%;
+}
+#bgc{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    /* z-index: -1; */
+}
+.books{
+    height: 400px;
+    width: 380px;
+    background-color: white;
+    border: 1px solid black;
+    position: absolute;
+    margin-right: 78rem;
+    margin-left: 50rem;
+    /* z-index: 0; */
+}
+#b1{
+    margin-right: 78rem;
+    margin-left: -10rem;
+    margin-top: 23rem; 
+}
+#b2{
+    margin-top: 23rem; 
+    margin-left: 48rem;  
+}
+#b4{
+    margin-left: 58rem;
+    margin-top: -93%;
+}
+#b3{
+
+    margin-left: 28rem;
+    margin-top: -93%;
+}
+#block{
+    display: flex;
+    align-items:center;
+    text-align: center;
+    justify-content: center;
+    margin-top: -85%;
+}
+.pic{
+    height: 100px;
+    width: 160px;
+    border: 1px solid white;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 15px;
+    margin-bottom: 2px;
+    cursor: pointer;
+    text-decoration: none;
+}
+#block{
+    cursor: pointer;
+}
+#b1 p{
+ font-weight:bold;
+}
+
+#block1{
+    display: flex;
+    align-items:center;
+    text-align: center;
+    justify-content: center;
+    margin-top: -92%;
+}
+
+#b2 p{
+    padding: 10px;
+    margin-top: 10px;
+    font-weight:bold;
+}
+
+#block2{
+    display: flex;
+    align-items:center;
+    text-align: center;
+    justify-content: center;
+    margin-top: -85%;
+}
+#b3 p{
+    padding: 10px;
+    margin-top: 10px;
+    font-weight:bold;
+}
+
+#block3{
+    display: flex;
+    align-items:center;
+    text-align: center;
+    justify-content: center;
+    margin-top: -82%;
+}
+#b4 p{
+    padding: 10px;
+    margin-top: 10px;
+    font-weight:bold;
+} 
+
+.bookspe{
+    height: 480px;
+    width: 400px;
+    background-color: white;
+    border: 1px solid white;
+    position: absolute;
+    margin-top: 15rem;
+    margin-right: 78rem;
+    border: 1px solid white;
+    z-index: 0;
+}
+#page2{
+    height: 100%;
+    width: 100%;
+    background-color:green;
+    background-image:linear-gradient(rgb(94, 194, 94),beige);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -30px;
+}
+#bgc{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    /* z-index: -1; */
+}
+.books{
+    height: 480px;
+    width: 400px;
+    background-color: white;
+    border: 1px solid white;
+    position: absolute;
+    margin-top: 18rem;
+    margin-right: 78rem;
+    /* z-index: 0; */
+}
+#b11{
+    margin-bottom: 10%;
+    margin-right: 85rem;
+    margin-left: -2rem; 
+}
+#b22{
+    margin-top: 5px;
+    margin-left: 48rem; 
+    margin-bottom:  25%; 
+}
+#b44{
+    margin-left: 58rem;
+}
+#b33{
+    margin-left: 28rem;
+    margin-top: -25rem;
+    position: absolute; 
+}
+#blockP2{
+    display: flex;
+    align-items:center;
+    text-align: center;
+    justify-content: center;
+    margin-top:-90%;
+}
+.pic{
+    height: 110px;
+    width: 180px;
+    border: 1px solid white;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    text-decoration: none;
+}
+#blockP2{
+    cursor: pointer;
+
+}
+
+#blockP22{
+    display: flex;
+    align-items:center;
+    text-align: center;
+    justify-content: center;
+    margin-top: -95%;
+}
+
+#b22 p{
+    padding: 10px;
+    margin-top: 10px;
+    font-weight:bold;
+}
+
+#blockP23{
+    display: flex;
+    align-items:center;
+    text-align: center;
+    justify-content: center;
+    margin-top: -85%;
+}
+#b33 p{
+    /* padding: 10px;
+    margin-top: 20px; */
+    font-weight:bold;
+}
+#blockP24{
+    display: flex;
+    align-items:center;
+    text-align: center;
+    justify-content: center;
+    margin-top: -95%;
+}
+#b44 p{
+    padding: 10px;
+    margin-top: 10px;
+    font-weight:bold;
+    font-size: 25px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#booksp{
+    height: 480px;
+    width: 400px;
+    border: 1px solid black;
+}
+#bookspe21{
+    height: 180px;
+    width: 380px;
+    background-color: white;
+    border: 1px solid white;
+    position: absolute;
+    margin-right: 78rem;
+    margin-top: -25rem;
+    z-index: 0;
+}
+a{
+    text-decoration: none;
+    color:black;
+}
+#bookspe22{
+    height: 250px;
+    width: 370px;
+    background-color: white;
+    border: 1px solid border;
+    position: absolute;
+    margin-top: -12rem;
+    margin-right: 78rem;
+    margin-left: 10px;
+    border: 1px solid white;
+    z-index: 0;
+}
+#portion{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content:center;
+}
+#por1{
+    width: 50%;
+    height: 50%;
+}
+#por2{
+    width: 40%;
+    border: 1px solid beige;
+    height: 100px;
+    padding: 20px;
+
+}
+#remainPortion{
+    height: 60px;
+    width:auto;
+    border: 1px solid black;
+    margin-top: 36%;
+    background-color: white;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding: 10px;
+    justify-content: space-evenly;
+}
+.navbar{
+    height: 340px;
+    width: 115rem;
+    border: 1px solid white;
+    margin-top: 650px;    
+    /* display: flex; */
+    overflow-x: auto; /* ALLOW TO SCROLL WHILE THE ACTUAL WIDTH IS EXCEEDED*/
+    white-space: nowrap; /* THE CONTENTS SHOULD ARRANGED TO THE SAME LINE OR ONE-LINE*//*REMOVE THE SCROLLBAR*/
+    -ms-overflow-style:none; /*REMOVE THE SCROLLBAR*/
+    background-color: white;
+} 
+#navbar:hover{
+    scrollbar-width:thin;
+} 
+#p{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    padding-top:10px; 
+    padding-left:20px;
+    display: flex;
+}
+#p p{
+    margin-left: 30px;
+    margin-top: 10px;
+    font-size:18px;
+    color: blue;
+    cursor: pointer;
+}
+#p p:hover{
+    text-decoration:underline;
+}
+
+#navbar img{
+    padding-top: 30px;
+    padding: 20px 20px;
+    height: 225px;
+    margin-top: 20px;
+}
+.Nav-Container {
+    position: fixed;
+    top: 10;
+    width: 800px;
+    /* overflow: hidden; */
+    background-color: rgb(205, 197, 244);
+    /* display: flex; */
+    align-items: center;
+    z-index: 1000;
+    cursor: pointer;
+}
+.navbar::-webkit-scrollbar {
+    display:none;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    /* padding: 10px 15px; */
+    font-size: 16px;
+    /* transition: background 0.3s; */
+    flex-shrink: 0;/*TO ENSURE THAT THE STARTING ELEMENT IS VIEWED ALL THE TIME*/
+} 
+#navh1{
+    position: absolute;
+}
+#page3{
+    height: 100%;
+    width: 100%;
+    background-image:linear-gradient(beige,whitesmoke);
+}
+#extra{
+    height: 70px;
+    width: 100%;
+    background-color: beige;
+}
+.cardback{
+    height: 360px ;
+    width: 96%;
+    background-color: white;
+    /* margin-left: 35px;
+    margin-right: 50px; */
+    border-radius: 2px;
+    white-space: nowrap;
+    overflow-x: auto;
+    scrollbar-width:none;
+    margin-left: 40px;
+    overflow-y: hidden;
+}
+.cards{
+    background-color: white;
+    margin-left: 40px;
+    margin-top: 90px;
+    display: inline-block;
+}
+.cards img{
+    height: 250px;
+}
+.Cards{
+    background-color: white;
+    margin: 10px;
+    margin-top: 5rem;
+    display: inline-block;
+    position: relative;
+    padding: 0px 20px;
+    transform:translate(0%);
+
+}
+.cardback:hover{
+    scrollbar-width: thin;
+}
+#card1{
+    margin-top: -150px;
+}
+#cardh1{
+    position: absolute;
+}
+h1{
+    font-size: 30px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding-top: 20px;
+    padding-bottom: 0px;
+    padding-left:30px;
+}
+#pets{
+    height: 360px ;
+    width: 96%;
+    background-color: white;
+    /* margin-left: 35px;
+    margin-right: 50px; */
+    border-radius: 2px;
+    margin-top: 30px;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+    margin-left:40px;
+    padding: 1px;
+}
+/* .Cards img{
+    height: 200px;
+    position: relative;
+    box-sizing: border-box;
+} */
+#fakeheaderh1{
+    /* border: 1px solid black; */
+    height: 50px;
+    width: 100%;
+    position: fixed;
+}
+.cards:hover{
+    scrollbar-width: thin;
+}
+#peth1{
+    position: absolute;
+}
+#pets:hover{
+    scrollbar-width: thin;
+}
+#petDog i{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    color: white;
+    opacity: 3;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    position: absolute;
+}
+#petDog i:hover{
+        color: grey;
+}
+#petDog img{
+    height: 230px;
+}
+#box i{
+    margin-top: -30%;
+}
+#box{
+    height: 100px;
+    width: 70px;
+    border: 1px solid white;
+    margin-top: 120px;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    size: 50px;
+    opacity: 0.6;
+
+}
+.box{
+    display: flex;
+    z-index: 10;
+}
+#box:hover{
+    background-color: lightgrey;
+}
+#box i:hover{
+    color: black;
+}
+#box1{
+    height: 100px;
+    width: 70px;
+    border: 1px solid white;
+    margin-top: -180px;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    size: 50px;
+    opacity: 0.6;
+    margin-left: 92%;
+}
+#box1:hover{
+    background-color: lightgrey;
+} */
+#box1 i:hover{
+    color: black;
+}
+#dailyitems{
+    height: 360px;
+    width: 95%;
+    margin: 20px;
+    margin-left: 40px;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: thin;
+}
+#dailyitems img{
+    height: 260px;
+    margin-top: 15px;
+    width: 190px;
+}
+
+/* #daily{
+    height: 
+} */
+#dailyitems p{
+    font-size: 30px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight:bold;
+    margin: 10px;
+    margin-left: 20px;
+    position: absolute;
+
+}
+#dailyh1 a{
+    font-size: 18px;margin-left: 30px;font-weight:200;
+}
+#dailyh1 a:hover{
+    text-decoration:underline;
+    color: blue;
+}
+.daily{
+    /* position: absolute; */
+    display: inline-block;
+    margin-top: 25px;
+    margin-left: 50px;   
+    height: 220px;
+    width: 150px;
+}
+#d12{
+    margin-left: 10px;
+}
+.daily img{
+    background-image: cover;
+    height: 230px; width: 160px;margin-top: 0px;
+}
